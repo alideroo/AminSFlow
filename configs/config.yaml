@@ -1,0 +1,16 @@
+defaults:
+  - _self_
+  - experiment: fixedbb/aminsflow_if_esm1b_650m_pifold
+
+seed: ${train.seed}
+test: false
+paths:
+  root: ${oc.env:AMINSFLOW_ROOT}
+  data_dir: ${paths.root}/data
+  log_dir: ${paths.root}/logs/${name}
+  ckpt_dir: ${paths.log_dir}/checkpoints
+hydra:
+  run:
+    dir: ${paths.log_dir}
+  job:
+    chdir: true

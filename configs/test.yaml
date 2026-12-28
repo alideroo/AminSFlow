@@ -1,0 +1,11 @@
+defaults:
+  - config
+  - _self_
+
+experiment_path: null
+ckpt_path: best.ckpt
+data_split: test
+mode: predict
+hydra:
+  run:
+    dir: ${paths.root}/logs/evaluation/${name}/${now:%Y-%m-%d_%H-%M-%S}

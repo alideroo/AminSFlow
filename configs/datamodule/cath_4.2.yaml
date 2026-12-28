@@ -1,0 +1,17 @@
+_target_: cath
+
+data_dir: '${paths.data_dir}/cath_4.2'
+chain_set_jsonl: 'chain_set.jsonl'
+chain_set_splits_json: 'chain_set_splits.json'
+max_length: 500
+atoms: ['N', 'CA', 'C', 'O']
+
+alphabet:
+  name: esm
+  featurizer: cath
+
+max_tokens: 6000
+sort: true
+num_workers: 8
+pin_memory: true
+
